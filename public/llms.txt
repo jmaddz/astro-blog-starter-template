@@ -1,0 +1,17 @@
+# mymyo.info
+
+> James Maddock, Clinical Myotherapist and Remedial Massage Therapist, practising at The Urban Alchemist, Carlton North, Melbourne. Assessment-led treatment of musculoskeletal pain, manual lymphatic drainage, and remedial massage. Online booking via Cliniko.
+
+Core:
+- [Home](https://mymyo.info/): how James works - assessment before treatment, pain as data, treatment paced to your readiness
+- [Services](https://mymyo.info/services/): Clinical Myotherapy, manual lymphatic drainage, remedial massage, dry needling, exercise rehabilitation
+- [What is Clinical Myotherapy?](https://mymyo.info/what-is-myotherapy/): plain-language explainer, and how it differs from physiotherapy, osteopathy, and remedial massage
+- [Who I work with](https://mymyo.info/who-i-work-with/): hypermobility and hEDS, perimenopause and menopause, neurodivergent clients, oncology-adjacent support, trans and gender-diverse clients
+- [About](https://mymyo.info/about/): background, training, and approach
+- [Contact](https://mymyo.info/contact/): location, email, and online booking
+- [Blog](https://mymyo.info/blog/): plain-language writing on pain, recovery, and practice
+
+Blog posts:
+- [New letters after the name](https://mymyo.info/blog/new-letters-after-the-name/): becoming a Clinical Myotherapist after nineteen years of practice
+- [Pain is data, not damage](https://mymyo.info/blog/pain-is-data-not-damage/): what pain neuroscience education is and why it works
+- [Manual lymphatic drainage: what it actually does](https://mymyo.info/blog/manual-lymphatic-drainage-explained/): who MLD helps, why the first appointment is 90 minutes, and what it cannot do
