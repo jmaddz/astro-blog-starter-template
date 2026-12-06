@@ -35,6 +35,9 @@ import { SITE_TITLE, BOOKING_URL } from '../consts';
 </script>
 <style>
 	header {
+		position: sticky;
+		top: 0;
+		z-index: 20;
 		margin: 0;
 		padding: 0 1em;
 		background: var(--surface);
@@ -105,8 +108,30 @@ import { SITE_TITLE, BOOKING_URL } from '../consts';
 		display: inline;
 	}
 	@media (max-width: 720px) {
-		.book-link {
+		header {
+			position: static;
+		}
+		nav {
+			flex-wrap: wrap;
+		}
+		.internal-links {
+			order: 3;
+			display: flex;
+			width: 100%;
+			justify-content: center;
+			overflow-x: auto;
+			scrollbar-width: none;
+		}
+		.internal-links::-webkit-scrollbar {
 			display: none;
+		}
+		nav a {
+			padding: 0.6em 0.55em;
+			white-space: nowrap;
+		}
+		.book-link {
+			display: inline;
+			font-size: 0.9em;
 		}
 	}
 </style>

@@ -11,6 +11,7 @@ import { BOOKING_URL } from '../consts';
 		<BaseHead
 			title="Contact | My Myo"
 			description="Find and book James Maddock, Clinical Myotherapist, at The Urban Alchemist, Carlton North, Melbourne."
+			image="/blog/Clinic Room 02.jpg"
 		/>
 	</head>
 	<body>
@@ -30,6 +31,20 @@ import { BOOKING_URL } from '../consts';
 				<span class="cta-caption">Secure online booking with Cliniko.</span>
 			</p>
 
+			<h2>The room you'll be in</h2>
+			<img
+				class="room"
+				src="/blog/Clinic Room 02.jpg"
+				alt="The treatment room at The Urban Alchemist: massage table with a green cover, desk and chairs, plants, anatomy posters on the wall, and daylight from a window"
+				width="1020"
+				height="438"
+				loading="lazy"
+			/>
+			<p>
+				No stock photography: this is the actual room, phone camera and all.
+				Plants, anatomy posters, a big window, and a heated table.
+			</p>
+
 			<h2>Other ways to reach me</h2>
 			<ul>
 				<li>Email: <a href="mailto:hello@massage.melbourne">hello@massage.melbourne</a></li>
@@ -46,3 +61,13 @@ import { BOOKING_URL } from '../consts';
 		<Footer />
 	</body>
 </html>
+
+<style>
+	.room {
+		display: block;
+		width: 100%;
+		aspect-ratio: 21 / 9;
+		object-fit: cover;
+		object-position: center 45%;
+	}
+</style>

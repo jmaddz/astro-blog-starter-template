@@ -51,6 +51,9 @@
   font-style: normal;
   font-display: swap;
 }
+html {
+  scroll-behavior: smooth;
+}
 body {
   font-family: "Atkinson", sans-serif;
   margin: 0;
@@ -63,11 +66,11 @@ body {
   word-wrap: break-word;
   overflow-wrap: break-word;
   color: rgb(var(--gray-dark));
-  font-size: 20px;
+  font-size: clamp(18px, 0.8vw + 13.6px, 22px);
   line-height: 1.7;
 }
 main {
-  width: 720px;
+  width: 46rem;
   max-width: calc(100% - 2em);
   margin: auto;
   padding: 3em 1em;
@@ -158,6 +161,12 @@ hr {
     padding: 1em;
   }
 }
+/* Very large desktops: let the column grow again, keeping line length sane */
+@media (min-width: 1600px) {
+  main {
+    width: 52rem;
+  }
+}
 
 .sr-only {
   border: 0;
@@ -244,5 +253,5 @@ hr {
   color: var(--accent);
 }
 [id] {
-  scroll-margin-top: 1em;
+  scroll-margin-top: 4.5em;
 }
