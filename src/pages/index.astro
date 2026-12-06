@@ -2,6 +2,7 @@
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Murmur from '../components/Murmur.astro';
 import { SITE_TITLE, SITE_DESCRIPTION, BOOKING_URL } from '../consts';
 ---
 
@@ -20,6 +21,14 @@ import { SITE_TITLE, SITE_DESCRIPTION, BOOKING_URL } from '../consts';
 				working with bodies, and in 2026 completed a Bachelor of Health Science
 				(Clinical Myotherapy) to deepen how I assess, treat, and help you recover.
 			</p>
+			<img
+				class="hero"
+				src="/brand/hero-murmuration.svg"
+				alt="A line-art murmuration of starlings flowing across a cream sky, five green birds leading the turn, a crescent moon at top left and a radiant sun at top right"
+				width="1020"
+				height="510"
+				loading="eager"
+			/>
 
 			<h2>Start where you are</h2>
 			<p>
@@ -48,6 +57,8 @@ import { SITE_TITLE, SITE_DESCRIPTION, BOOKING_URL } from '../consts';
 					before you commit to anything.</span>
 				</a>
 			</div>
+
+			<Murmur />
 
 			<h2>How I work</h2>
 			<p>
@@ -98,3 +109,11 @@ import { SITE_TITLE, SITE_DESCRIPTION, BOOKING_URL } from '../consts';
 		<Footer />
 	</body>
 </html>
+
+<style>
+	.hero {
+		display: block;
+		width: 100%;
+		margin: 0 auto 2em;
+	}
+</style>

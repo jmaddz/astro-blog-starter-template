@@ -1,0 +1,19 @@
+---
+// Five-starling section divider, drawn from the family crest: research suggests
+// five to seven birds at the edge of a murmuration are all it takes to change
+// the direction of the whole flock. Renders via CSS mask so the colour adapts
+// to the active theme automatically.
+---
+
+<div class="murmur" role="presentation" aria-hidden="true"></div>
+
+<style>
+	.murmur {
+		height: 40px;
+		max-width: 230px;
+		margin: 2.75em auto;
+		background-color: rgb(var(--gray));
+		-webkit-mask: url('/brand/murmur-divider.svg') center / contain no-repeat;
+		mask: url('/brand/murmur-divider.svg') center / contain no-repeat;
+	}
+</style>

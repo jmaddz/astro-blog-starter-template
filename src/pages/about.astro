@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/BlogPost.astro';
+import Murmur from '../components/Murmur.astro';
 ---
 
 <Layout
@@ -13,6 +14,14 @@ import Layout from '../layouts/BlogPost.astro';
 		Bachelor of Health Science (Clinical Myotherapy) at Torrens University, undertaken
 		part-time over six years while continuing to practise. Along the way I've taught
 		anatomy and massage technique at diploma level, and I plan to return to teaching.
+	</p>
+
+	<div class="crest" role="img" aria-label="James's crest: seven starlings in a hexagonal arrangement between two cupped hands, a crescent moon and radiant sun above, and a scroll reading Nodo, ergo sumus"></div>
+	<p class="crest-caption">
+		My motto, sort of: <strong>Nodo, ergo sumus</strong> ("I node, therefore we are").
+		It's Descartes with the individualism taken out. No starling leads a murmuration;
+		a handful of birds at the edge can turn the whole flock, and everything I practise
+		rests on that same idea. Nothing about you, or anyone, heals alone.
 	</p>
 
 	<h2>Why I practise the way I do</h2>
@@ -49,6 +58,8 @@ import Layout from '../layouts/BlogPost.astro';
 		the whole person.
 	</p>
 
+	<Murmur />
+
 	<h2>Where I practise</h2>
 	<p>
 		I practise as a subcontractor at <a href="https://theurbanalchemist.com.au" target="_blank">The Urban Alchemist</a>
@@ -57,3 +68,20 @@ import Layout from '../layouts/BlogPost.astro';
 		See <a href="/contact">contact</a> for booking details.
 	</p>
 </Layout>
+
+<style>
+	.crest {
+		width: min(300px, 80%);
+		aspect-ratio: 1;
+		margin: 2.75em auto 1em;
+		background-color: rgb(var(--gray));
+		-webkit-mask: url('/brand/heraldic_crest.png') center / contain no-repeat;
+		mask: url('/brand/heraldic_crest.png') center / contain no-repeat;
+	}
+	.crest-caption {
+		text-align: center;
+		font-size: 0.85em;
+		color: rgb(var(--gray));
+		margin-bottom: 2.5em;
+	}
+</style>
