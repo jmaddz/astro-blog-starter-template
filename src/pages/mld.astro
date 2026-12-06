@@ -1,0 +1,134 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { BOOKING_URL } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Manual Lymphatic Drainage (MLD) | My Myo"
+			description="Vodder-based Manual Lymphatic Drainage in Carlton North, Melbourne: post-surgical recovery, oncology and lymphoedema support, chronic illness. 90-minute initial appointments with James Maddock."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Manual Lymphatic Drainage (MLD)</h1>
+			<p class="lede">
+				Slow, light, rhythmical, and precise. MLD is a hands-on technique that works
+				with your lymphatic system rather than pushing fluid around by force.
+				I've practised the Vodder approach continuously since 2007.
+			</p>
+
+			<h2>What MLD actually is</h2>
+			<p>
+				Your lymphatic system is your body's second drainage network: fine vessels
+				that collect fluid, immune cells, and waste from the spaces between your
+				cells and return them to the bloodstream. Unlike your blood, it has no
+				central pump. The lymph vessels move fluid themselves, through little
+				muscular segments with one-way valves that contract a few times a minute,
+				all day, whether you're paying attention or not.
+			</p>
+			<p>
+				MLD works with that pump rather than overriding it. The pressure is very
+				light and the pace is slow, because the superficial lymph vessels sit just
+				under the skin: press harder and you flatten the very vessels you're trying
+				to work with. Think of it as helping a sluggish creek find its channel
+				rather than blasting it with a fire hose.
+			</p>
+
+			<h2>If you've had "lymphatic massage" somewhere else</h2>
+			<p>
+				Plenty of people come to me having tried MLD elsewhere, and the story is
+				often the same: the treatment was quick, firm, oily, and felt like a
+				regular massage with "lymphatic" in the name. If that's your experience,
+				what you had might have been pleasant, but it probably wasn't MLD. The
+				real thing is unhurried, uses little or no oil so the skin can be stretched
+				rather than glided over, and follows specific hand sequences with
+				deliberate pauses. The pauses matter: they give the vessels time to fill
+				and move fluid, in the direction the anatomy dictates, not just toward
+				wherever feels tense.
+			</p>
+
+			<h2>Who I work with</h2>
+			<ul>
+				<li>
+					<strong>Post-surgical recovery.</strong> Cosmetic and plastic surgery,
+					orthopaedic procedures, and anything else where swelling is part of the
+					healing picture. Always alongside your surgical team's aftercare
+					instructions, never instead of them.
+				</li>
+				<li>
+					<strong>Oncology and lymphoedema support.</strong> Post-treatment
+					lymphoedema management, coordinated with your medical team, at a pace
+					your body sets.
+				</li>
+				<li>
+					<strong>Chronic illness and persistent swelling.</strong> Complex and
+					chronic conditions, including gastrointestinal ones, where people
+					often tell me this is one of the few treatments that doesn't ask much
+					of them.
+				</li>
+			</ul>
+			<p>
+				One safety note first: if you have new, unexplained, or one-sided
+				swelling, that needs a medical review before any bodywork, mine included.
+				Once that's cleared, I'm glad to work with you.
+			</p>
+
+			<h2>Why your first appointment is 90 minutes</h2>
+			<p>
+				Initial MLD appointments include 20 to 30 minutes of history-taking and
+				education about your lymphatic system before any hands-on work. That
+				isn't padding. Swelling has causes, and some of them change what we
+				should and shouldn't do. You'll leave the first appointment knowing what
+				the technique can do for your situation, what it can't, and what you can
+				do at home: breathing, movement, skin care, and whether a compression
+				garment is worth exploring.
+			</p>
+			<p>
+				On that: I don't fit medical compression garments. If a garment is the
+				right next step, I'll refer you to an appropriately credentialled
+				lymphoedema practitioner for measuring and fitting.
+			</p>
+
+			<h2>What MLD can't do</h2>
+			<ul>
+				<li>
+					<strong>It isn't a detox.</strong> Your liver and kidneys handle that.
+					The lymphatic system moves fluid and immune cells; "flushing toxins"
+					is marketing language, not physiology.
+				</li>
+				<li>
+					<strong>It doesn't reduce fat.</strong> There's no credible evidence
+					MLD causes fat loss. Inch-loss claims usually describe temporary
+					fluid shifts, which is worth knowing before you spend money on a
+					package.
+				</li>
+				<li>
+					<strong>It doesn't replace medical care.</strong> Lymphoedema and
+					post-surgical swelling are medical territory. I work inside your
+					existing team's plan and refer onward when something is outside my
+					scope.
+				</li>
+			</ul>
+
+			<h2>Read more</h2>
+			<p>
+				<a href="/blog/manual-lymphatic-drainage-explained/">Manual lymphatic
+				drainage: what it actually does</a> covers who MLD helps and why I teach
+				rather than just treat. You might also like the
+				<a href="/services">full services list</a> or
+				<a href="/who-i-work-with">who I work with</a>.
+			</p>
+			<p class="cta-wrap">
+				<a class="cta-button" href={BOOKING_URL} target="_blank">Book Now</a>
+				<span class="cta-caption">Secure online booking with Cliniko.</span>
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>

@@ -5,6 +5,7 @@
 Core:
 - [Home](https://mymyo.info/): how James works - assessment before treatment, pain as data, treatment paced to your readiness
 - [Services](https://mymyo.info/services/): Clinical Myotherapy, manual lymphatic drainage, remedial massage, dry needling, exercise rehabilitation
+- [Manual Lymphatic Drainage (MLD)](https://mymyo.info/mld/): what MLD actually is, how it differs from "lymphatic massage", post-surgical and oncology support, and what it cannot do
 - [What is Clinical Myotherapy?](https://mymyo.info/what-is-myotherapy/): plain-language explainer, and how it differs from physiotherapy, osteopathy, and remedial massage
 - [Who I work with](https://mymyo.info/who-i-work-with/): hypermobility and hEDS, perimenopause and menopause, neurodivergent clients, oncology-adjacent support, trans and gender-diverse clients
 - [About](https://mymyo.info/about/): background, training, and approach
